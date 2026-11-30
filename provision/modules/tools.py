@@ -20,6 +20,7 @@ ERASE_USERDATA_PINSET2_BOARDS = {
     'BRD4343S',
 }
 
+
 class Commander:
 
     def __init__(self, args, conn):
