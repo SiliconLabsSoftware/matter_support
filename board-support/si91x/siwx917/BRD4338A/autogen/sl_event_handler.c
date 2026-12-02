@@ -12,6 +12,7 @@
 #if defined(SL_MATTER_USE_SI70XX_SENSOR) && SL_MATTER_USE_SI70XX_SENSOR
 #include "sl_i2c_instances.h"
 #endif // defined(SL_MATTER_USE_SI70XX_SENSOR) && SL_MATTER_USE_SI70XX_SENSOR
+#include "sl_si91x_driver_gpio.h"
 #include "sl_si91x_button_instances.h"
 #include "sl_si91x_led_instances.h"
 #include "sl_ulp_timer_instances.h"
@@ -60,6 +61,7 @@ void sl_driver_init(void)
 #if defined(SL_MATTER_USE_SI70XX_SENSOR) && SL_MATTER_USE_SI70XX_SENSOR
   sl_i2c_init_instances();
 #endif // defined(SL_MATTER_USE_SI70XX_SENSOR) && SL_MATTER_USE_SI70XX_SENSOR
+  sl_gpio_driver_init();
   button_init_instances();
   led_init_instances();
 }

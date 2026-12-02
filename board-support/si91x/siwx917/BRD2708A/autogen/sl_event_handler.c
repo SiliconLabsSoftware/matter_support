@@ -9,6 +9,7 @@
 #include "sl_si91x_power_manager.h"
 #include "sl_si91x_power_manager_init.h"
 #endif // SL_ICD_ENABLED
+#include "sl_si91x_driver_gpio.h"
 #include "sl_si91x_button_instances.h"
 #include "sl_si91x_led_instances.h"
 #include "sl_ulp_timer_instances.h"
@@ -54,6 +55,7 @@ void sl_kernel_start(void)
 
 void sl_driver_init(void)
 {
+  sl_gpio_driver_init();
   button_init_instances();
   led_init_instances();
 }
